@@ -1,0 +1,15 @@
+# Google ADK Framework (pin to avoid dependency resolution hell)
+google-adk==1.2.1
+google-generativeai>=0.8.0
+
+# Supadata SDK for YouTube Transcript Extraction
+# Docs: https://docs.supadata.ai/integrations/python
+supadata
+
+# YouTube Data API
+google-api-python-client>=2.100.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+schedule>=1.2.0
